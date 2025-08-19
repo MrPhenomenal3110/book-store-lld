@@ -8,7 +8,7 @@ The project consists of three main Java files:
 
 1. **Book.java** - Defines the Book class with all necessary attributes and methods
 2. **DatasetReader.java** - Handles reading and parsing the CSV dataset
-3. **Main.java** - Main application with interactive menu and all required functionality
+3. **Driver.java** - Main application with interactive menu and all required functionality
 
 ## Features
 
